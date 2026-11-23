@@ -1,0 +1,90 @@
+body { font-family: Arial; margin: 0; background-color: #f5ede0; color: #333; }
+header { background-color: #8b4513; color: white; text-align: center; padding: 25px; }
+header h1 { margin: 0; }
+nav { background-color: #5c2e0b; text-align: center; padding: 12px; }
+nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+nav a:hover { color: #ffd27f; }
+section { width: 80%; margin: 25px auto; background: white; padding: 25px; border-radius: 8px; }
+h2 { color: #8b4513; }
+img { width: 350px; border-radius: 8px; display: block; margin: 20px auto; }
+video { display: block; margin: 20px auto; }
+table { border-collapse: collapse; width: 100%; }
+th { background-color: #8b4513; color: white; }
+th, td { border: 1px solid #999; padding: 10px; text-align: center; }
+footer { background-color: #5c2e0b; color: white; text-align: center; padding: 15px; }
+  
+.portada {
+  background-image: url("sanvicente1.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 25px;
+  text-shadow: 2px 2px 4px black;
+}.portada {
+  background-image: url("sanvicente1.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 25px;
+  text-shadow: 2px 2px 4px black;
+}
+
+.historia {
+  background-image: url("historia1.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 25px;
+  text-shadow: 2px 2px 4px black;
+}.historia {
+  background-image: url("historia1.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 25px;
+  text-shadow: 2px 2px 4px black;
+}
+
+.mineria {
+  background-image: url("mineria2.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 25px;
+  text-shadow: 2px 2px 4px black;
+}.mineria {
+  background-image: url("mineria2.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 25px;
+  text-shadow: 2px 2px 4px black;
+}
+
+.producion {
+  background-image: url("llamas.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 25px;
+  text-shadow: 2px 2px 4px black;
+}.produccion {
+  background-image: url("llamas.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 25px;
+  text-shadow: 2px 2px 4px black;
+}
+
+.turismo {
+  background-image: url("turis.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 25px;
+  text-shadow: 2px 2px 4px black;
+}.turismo {
+  background-image: url("turis.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 25px;
+  text-shadow: 2px 2px 4px black;
+}
+
+
+.galeria { display: flex; justify-content: center; flex-wrap: wrap; gap: 15px; }
+.galeria img { width: 250px; margin: 0; }
+
+iframe { display: block; margin: 20px auto; }
